@@ -15,7 +15,6 @@
             The goal is to understand how to link pages together and display content neatly.
         </p>
 
-        <!-- Buttons sa baba -->
         <div class="mt-4 d-flex justify-content-center gap-3">
             <a href="/home" class="custom-btn btn-primary-gradient">Back to Home</a>
             <a href="/contact" class="custom-btn btn-danger-gradient">Go to Contact</a>

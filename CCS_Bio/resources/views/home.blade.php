@@ -12,7 +12,7 @@
             of our Laravel project. Enjoy browsing and testing the routes!
         </p>
 
-        <!-- Buttons sa baba -->
+        
         <div class="mt-4 d-flex justify-content-center gap-3">
             <a href="/about" class="btn custom-btn-success">Go to About</a>
             <a href="/contact" class="btn custom-btn-danger">Go to Contact</a>

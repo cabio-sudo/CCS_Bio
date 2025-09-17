@@ -27,7 +27,7 @@
             <button type="submit" class="custom-btn btn-danger-gradient w-100">Send</button>
         </form>
 
-        <!-- Buttons sa baba -->
+      
         <div class="mt-4 d-flex justify-content-center gap-3">
             <a href="/home" class="custom-btn btn-primary-gradient">Back to Home</a>
             <a href="/about" class="custom-btn btn-success-gradient">Go to About</a>
